@@ -7,9 +7,11 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 export default function handler(_req: IncomingMessage, res: ServerResponse) {
-  const catalogPath = fs.existsSync(path.resolve(process.cwd(), 'src/data/skills-catalog.json'))
-    ? path.resolve(process.cwd(), 'src/data/skills-catalog.json')
-    : path.resolve(__dirname, '..', 'src/data/skills-catalog.json');
+  const catalogPath = fs.existsSync(path.resolve(process.cwd(), 'public/skills/_catalog.json'))
+    ? path.resolve(process.cwd(), 'public/skills/_catalog.json')
+    : fs.existsSync(path.resolve(process.cwd(), 'src/data/skills-catalog.json'))
+      ? path.resolve(process.cwd(), 'src/data/skills-catalog.json')
+      : path.resolve(__dirname, '..', 'public/skills/_catalog.json');
 
   let skillsCount = 0;
   try {

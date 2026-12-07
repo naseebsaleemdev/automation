@@ -4,7 +4,7 @@
   "outputDirectory": "dist",
   "functions": {
     "api/**/*.ts": {
-      "includeFiles": "{public/skills/**,src/data/**}"
+      "includeFiles": "public/skills/**"
     }
   }
 }

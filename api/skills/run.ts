@@ -20,7 +20,10 @@ function resolveProjectFile(...segments: string[]): string {
 let cachedSlugs: Set<string> | null = null;
 function getValidSlugs(): Set<string> {
   if (cachedSlugs) return cachedSlugs;
-  const catalogPath = resolveProjectFile('src/data/skills-catalog.json');
+  const pubPath = resolveProjectFile('public/skills/_catalog.json');
+  const catalogPath = fs.existsSync(pubPath)
+    ? pubPath
+    : resolveProjectFile('src/data/skills-catalog.json');
   const data = JSON.parse(fs.readFileSync(catalogPath, 'utf8')) as {
     skills: Array<{ slug: string }>;
   };
