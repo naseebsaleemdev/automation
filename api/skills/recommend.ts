@@ -199,7 +199,7 @@ export default async function handler(req: VercelRequest, res: ServerResponse) {
                 },
               },
             }),
-          2
+          i === 0 ? 2 : 1
         );
         break;
       } catch (err) {

@@ -221,7 +221,7 @@ export default async function handler(req: VercelRequest, res: ServerResponse) {
               contents,
               config: { systemInstruction },
             }),
-          2
+          i === 0 ? 2 : 1
         );
         break;
       } catch (err) {

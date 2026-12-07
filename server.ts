@@ -122,7 +122,7 @@ async function runWithModelFallback<T>(
   for (let i = 0; i < models.length; i++) {
     const model = models[i];
     try {
-      return await withRetry(() => fn(model), i === 0 ? 2 : 2);
+      return await withRetry(() => fn(model), i === 0 ? 2 : 1);
     } catch (err) {
       lastErr = err;
       const { transient } = formatErrorMessage(err);
