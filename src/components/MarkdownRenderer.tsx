@@ -23,20 +23,26 @@ function renderInline(text: string): React.ReactNode[] {
     }
 
     if (match[2] && match[3]) {
-      const href = match[3].startsWith('http://') || match[3].startsWith('https://')
-        ? match[3]
-        : `https://github.com/OneWave-AI/claude-skills/blob/main/${match[3].replace(/^\.\//, '')}`;
-      nodes.push(
-        <a
-          key={`link-${keyIdx++}`}
-          href={href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-blue-700 underline decoration-blue-300 underline-offset-2 hover:text-blue-900 hover:decoration-blue-600"
-        >
-          {match[2]}
-        </a>
-      );
+      const isExternal = match[3].startsWith('http://') || match[3].startsWith('https://');
+      if (isExternal) {
+        nodes.push(
+          <a
+            key={`link-${keyIdx++}`}
+            href={match[3]}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-700 underline decoration-blue-300 underline-offset-2 hover:text-blue-900 hover:decoration-blue-600"
+          >
+            {match[2]}
+          </a>
+        );
+      } else {
+        nodes.push(
+          <span key={`rel-${keyIdx++}`} className="font-medium text-slate-800">
+            {match[2]}
+          </span>
+        );
+      }
     } else if (match[4]) {
       nodes.push(
         <code

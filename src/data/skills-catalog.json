@@ -1,11 +1,6 @@
 {
   "repo": {
-    "owner": "OneWave-AI",
-    "name": "claude-skills",
-    "url": "https://github.com/OneWave-AI/claude-skills",
-    "license": "MIT",
     "standard": "Agent Skills Open Standard",
-    "standardUrl": "https://agentskills.io",
     "totalSkills": 230,
     "totalCategories": 15,
     "totalWithExtras": 86
@@ -86,9 +81,7 @@
         "refactor",
         "migration",
         "claude-code"
-      ],
-      "homepage": "https://github.com/OneWave-AI/claude-skills/tree/main/plugins/agent-army",
-      "documentationUrl": "https://github.com/OneWave-AI/claude-skills/blob/main/plugins/agent-army/README.md"
+      ]
     },
     {
       "name": "scout",
@@ -102,9 +95,7 @@
         "recommendations",
         "workflow",
         "claude-code"
-      ],
-      "homepage": "https://github.com/OneWave-AI/claude-skills/tree/main/plugins/scout",
-      "documentationUrl": "https://github.com/OneWave-AI/claude-skills/blob/main/plugins/scout/README.md"
+      ]
     },
     {
       "name": "scout-pro",
@@ -118,9 +109,7 @@
         "chains",
         "orchestration",
         "claude-code"
-      ],
-      "homepage": "https://github.com/OneWave-AI/claude-skills/tree/main/plugins/scout-pro",
-      "documentationUrl": "https://github.com/OneWave-AI/claude-skills/blob/main/plugins/scout-pro/README.md"
+      ]
     }
   ],
   "skills": [
@@ -139,9 +128,7 @@
         "references/automated-testing.md",
         "references/common-fixes.md",
         "references/wcag-checklist.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/accessibility-auditor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/accessibility-auditor/SKILL.md"
+      ]
     },
     {
       "slug": "agent-army",
@@ -153,9 +140,7 @@
       "userInvocable": true,
       "lines": 272,
       "words": 2446,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/agent-army",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/agent-army/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "agent-eval-harness",
@@ -174,9 +159,7 @@
       "userInvocable": false,
       "lines": 90,
       "words": 692,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/agent-eval-harness",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/agent-eval-harness/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "agent-swarm-deployer",
@@ -202,9 +185,7 @@
         "references/overview.md",
         "references/swarm-design.md",
         "references/task-configs.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/agent-swarm-deployer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/agent-swarm-deployer/SKILL.md"
+      ]
     },
     {
       "slug": "agent-team-builder",
@@ -225,9 +206,7 @@
         "references/config-schema.md",
         "references/output-files.md",
         "references/team-templates.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/agent-team-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/agent-team-builder/SKILL.md"
+      ]
     },
     {
       "slug": "agent-to-agent",
@@ -254,9 +233,7 @@
         "references/protocol.md",
         "references/registry.md",
         "references/workflows.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/agent-to-agent",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/agent-to-agent/SKILL.md"
+      ]
     },
     {
       "slug": "ai-coding-guardrails",
@@ -268,14 +245,12 @@
       "userInvocable": false,
       "lines": 56,
       "words": 626,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/ai-coding-guardrails",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/ai-coding-guardrails/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "ai-readiness-assessment",
       "name": "ai-readiness-assessment",
-      "description": "Assesses how ready a business is for AI adoption across six dimensions. Evaluates data maturity, tech stack, team skills, process documentation, budget, and culture. Generates a comprehensive ai-readiness-report.md with scores, gap analysis, and recommended starting points. Aligned with OneWave AI's audit methodology.",
+      "description": "Assesses how ready a business is for AI adoption across six dimensions. Evaluates data maturity, tech stack, team skills, process documentation, budget, and culture. Generates a comprehensive ai-readiness-report.md with scores, gap analysis, and recommended starting points.",
       "category": "Consulting and Professional Services",
       "tools": [
         "Read",
@@ -294,9 +269,7 @@
         "references/dimensions.md",
         "references/methodology.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/ai-readiness-assessment",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/ai-readiness-assessment/SKILL.md"
+      ]
     },
     {
       "slug": "animate",
@@ -318,9 +291,7 @@
         "references/gemini-integration.md",
         "references/scene-patterns.md",
         "scripts/scaffold.sh"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/animate",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/animate/SKILL.md"
+      ]
     },
     {
       "slug": "api-documentation-writer",
@@ -336,9 +307,7 @@
         "references/best-practices.md",
         "references/documentation-structure.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/api-documentation-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/api-documentation-writer/SKILL.md"
+      ]
     },
     {
       "slug": "api-endpoint-scaffolder",
@@ -350,9 +319,7 @@
       "userInvocable": false,
       "lines": 105,
       "words": 345,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/api-endpoint-scaffolder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/api-endpoint-scaffolder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "api-load-tester",
@@ -375,9 +342,7 @@
         "references/output-template.md",
         "references/rules-and-examples.md",
         "references/tool-commands.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/api-load-tester",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/api-load-tester/SKILL.md"
+      ]
     },
     {
       "slug": "athlete-social-media-manager",
@@ -389,9 +354,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 196,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/athlete-social-media-manager",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/athlete-social-media-manager/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "before-you-build",
@@ -403,9 +366,7 @@
       "userInvocable": false,
       "lines": 101,
       "words": 596,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/before-you-build",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/before-you-build/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "bi-measure-builder",
@@ -443,9 +404,7 @@
         "tests/specs/ytd.json",
         "tests/specs/ytd_fiscal_jul.json",
         "tests/test_measure_check.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/bi-measure-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/bi-measure-builder/SKILL.md"
+      ]
     },
     {
       "slug": "board-deck-generator",
@@ -468,9 +427,7 @@
         "references/examples.md",
         "references/stage-templates.md",
         "references/style-guide.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/board-deck-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/board-deck-generator/SKILL.md"
+      ]
     },
     {
       "slug": "bookkeeping-close",
@@ -491,9 +448,7 @@
         "references/close-checklist.md",
         "references/platform-notes.md",
         "scripts/reconcile.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/bookkeeping-close",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/bookkeeping-close/SKILL.md"
+      ]
     },
     {
       "slug": "bracket-predictor",
@@ -505,9 +460,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 199,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/bracket-predictor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/bracket-predictor/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "brand-consistency-checker",
@@ -519,9 +472,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 190,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/brand-consistency-checker",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/brand-consistency-checker/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "brand-voice-analyzer",
@@ -548,9 +499,7 @@
         "references/metrics.md",
         "references/review-mode.md",
         "references/voice-dimensions.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/brand-voice-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/brand-voice-analyzer/SKILL.md"
+      ]
     },
     {
       "slug": "browser-test-loop",
@@ -569,9 +518,7 @@
       "userInvocable": false,
       "lines": 82,
       "words": 614,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/browser-test-loop",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/browser-test-loop/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "budget-optimizer",
@@ -583,9 +530,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 181,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/budget-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/budget-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cash-flow-forecaster",
@@ -603,9 +548,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 465,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cash-flow-forecaster",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cash-flow-forecaster/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "champion-identifier",
@@ -625,9 +568,7 @@
         "references/outreach-templates.md",
         "references/playbook.md",
         "references/scoring-framework.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/champion-identifier",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/champion-identifier/SKILL.md"
+      ]
     },
     {
       "slug": "churn-autopsy",
@@ -654,9 +595,7 @@
         "references/output-template.md",
         "references/root-cause-taxonomy.md",
         "references/standards.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/churn-autopsy",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/churn-autopsy/SKILL.md"
+      ]
     },
     {
       "slug": "claude-design-critic",
@@ -677,9 +616,7 @@
       "userInvocable": false,
       "lines": 78,
       "words": 667,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/claude-design-critic",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/claude-design-critic/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "claude-design-system-architect",
@@ -700,9 +637,7 @@
       "userInvocable": false,
       "lines": 61,
       "words": 672,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/claude-design-system-architect",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/claude-design-system-architect/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "claude-landing-composer",
@@ -723,9 +658,7 @@
       "userInvocable": false,
       "lines": 59,
       "words": 670,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/claude-landing-composer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/claude-landing-composer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "claude-md-writer",
@@ -744,9 +677,7 @@
       "userInvocable": false,
       "lines": 78,
       "words": 678,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/claude-md-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/claude-md-writer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "client-health-dashboard",
@@ -790,9 +721,7 @@
         "references/output-format.md",
         "references/risk-and-recommendations.md",
         "references/scoring-model.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/client-health-dashboard",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/client-health-dashboard/SKILL.md"
+      ]
     },
     {
       "slug": "client-proposal-generator",
@@ -820,9 +749,7 @@
         "references/terms.md",
         "references/timeline.md",
         "references/tone-and-quality.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/client-proposal-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/client-proposal-generator/SKILL.md"
+      ]
     },
     {
       "slug": "code-review-pro",
@@ -836,9 +763,7 @@
       "words": 732,
       "extraFiles": [
         "references/checklist.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/code-review-pro",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/code-review-pro/SKILL.md"
+      ]
     },
     {
       "slug": "cold-email-sequence-generator",
@@ -855,9 +780,7 @@
         "references/optimization.md",
         "references/output-format.md",
         "references/quick-start-templates.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cold-email-sequence-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cold-email-sequence-generator/SKILL.md"
+      ]
     },
     {
       "slug": "color-palette-extractor",
@@ -873,9 +796,7 @@
         "references/color-theory.md",
         "references/export-formats.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/color-palette-extractor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/color-palette-extractor/SKILL.md"
+      ]
     },
     {
       "slug": "commercial-lease-analyzer",
@@ -893,9 +814,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 615,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/commercial-lease-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/commercial-lease-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "company-announcement-writer",
@@ -907,9 +826,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 174,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/company-announcement-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/company-announcement-writer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "competitor-content-analyzer",
@@ -921,9 +838,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 184,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/competitor-content-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/competitor-content-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "competitor-intel-agent",
@@ -946,9 +861,7 @@
         "references/intel-report-format.md",
         "references/monitoring-dimensions.md",
         "references/scoring-and-rules.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/competitor-intel-agent",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/competitor-intel-agent/SKILL.md"
+      ]
     },
     {
       "slug": "competitor-price-tracker",
@@ -960,9 +873,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 196,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/competitor-price-tracker",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/competitor-price-tracker/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "compliance-checker",
@@ -986,9 +897,7 @@
         "references/frameworks.md",
         "references/output-template.md",
         "references/scan-patterns.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/compliance-checker",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/compliance-checker/SKILL.md"
+      ]
     },
     {
       "slug": "contact-hunter",
@@ -1004,9 +913,7 @@
         "references/compliance.md",
         "references/output-templates.md",
         "references/search-queries.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/contact-hunter",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/contact-hunter/SKILL.md"
+      ]
     },
     {
       "slug": "content-repurposer",
@@ -1018,9 +925,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 213,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/content-repurposer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/content-repurposer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "context-budget",
@@ -1032,9 +937,7 @@
       "userInvocable": false,
       "lines": 77,
       "words": 672,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/context-budget",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/context-budget/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "contract-analyzer",
@@ -1051,9 +954,7 @@
         "references/key-terms.md",
         "references/output-template.md",
         "references/risk-flags.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/contract-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/contract-analyzer/SKILL.md"
+      ]
     },
     {
       "slug": "contract-redliner",
@@ -1076,9 +977,7 @@
         "references/output-template.md",
         "references/redline-format.md",
         "references/risk-categories.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/contract-redliner",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/contract-redliner/SKILL.md"
+      ]
     },
     {
       "slug": "conversation-archaeologist",
@@ -1090,9 +989,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 253,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/conversation-archaeologist",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/conversation-archaeologist/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-calendar-defrag",
@@ -1108,9 +1005,7 @@
       "userInvocable": false,
       "lines": 39,
       "words": 539,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-calendar-defrag",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-calendar-defrag/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-contract-renewal-radar",
@@ -1128,9 +1023,7 @@
       "userInvocable": false,
       "lines": 44,
       "words": 543,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-contract-renewal-radar",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-contract-renewal-radar/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-data-room-builder",
@@ -1149,9 +1042,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 484,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-data-room-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-data-room-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-deal-room",
@@ -1179,9 +1070,7 @@
         "references/phase-procedures.md",
         "references/risk-scoring.md",
         "references/term-extraction-checklist.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-deal-room",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-deal-room/SKILL.md"
+      ]
     },
     {
       "slug": "cowork-expense-audit",
@@ -1199,9 +1088,7 @@
       "userInvocable": false,
       "lines": 40,
       "words": 488,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-expense-audit",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-expense-audit/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-folder-organizer",
@@ -1219,9 +1106,7 @@
       "userInvocable": false,
       "lines": 44,
       "words": 522,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-folder-organizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-folder-organizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-hiring-screener",
@@ -1239,9 +1124,7 @@
       "userInvocable": false,
       "lines": 36,
       "words": 474,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-hiring-screener",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-hiring-screener/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-home-inventory",
@@ -1260,9 +1143,7 @@
       "userInvocable": false,
       "lines": 39,
       "words": 536,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-home-inventory",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-home-inventory/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-inbox-triage",
@@ -1279,9 +1160,7 @@
       "userInvocable": false,
       "lines": 48,
       "words": 532,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-inbox-triage",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-inbox-triage/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-invoice-chaser",
@@ -1299,9 +1178,7 @@
       "userInvocable": false,
       "lines": 44,
       "words": 544,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-invoice-chaser",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-invoice-chaser/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-medical-bill-auditor",
@@ -1320,9 +1197,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 549,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-medical-bill-auditor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-medical-bill-auditor/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-qbr-builder",
@@ -1340,9 +1215,7 @@
       "userInvocable": false,
       "lines": 36,
       "words": 501,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-qbr-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-qbr-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-rfp-response",
@@ -1361,9 +1234,7 @@
       "userInvocable": false,
       "lines": 36,
       "words": 507,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-rfp-response",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-rfp-response/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-sop-writer",
@@ -1381,9 +1252,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 551,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-sop-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-sop-writer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-tax-prep-organizer",
@@ -1401,9 +1270,7 @@
       "userInvocable": false,
       "lines": 39,
       "words": 512,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-tax-prep-organizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-tax-prep-organizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "cowork-vendor-comparison",
@@ -1422,9 +1289,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 491,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cowork-vendor-comparison",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cowork-vendor-comparison/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "crm-data-cleanup",
@@ -1445,9 +1310,7 @@
         "references/vendor-notes.md",
         "scripts/dedupe.py",
         "scripts/evaluate.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/crm-data-cleanup",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/crm-data-cleanup/SKILL.md"
+      ]
     },
     {
       "slug": "cross-conversation-project-manager",
@@ -1459,9 +1322,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 247,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/cross-conversation-project-manager",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cross-conversation-project-manager/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "css-animation-creator",
@@ -1484,9 +1345,7 @@
         "references/scroll-animations.md",
         "references/tailwind-config.md",
         "references/transitions.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/css-animation-creator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/css-animation-creator/SKILL.md"
+      ]
     },
     {
       "slug": "csv-excel-merger",
@@ -1502,9 +1361,7 @@
         "references/merge_strategies.md",
         "references/output_template.md",
         "scripts/profile_inputs.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/csv-excel-merger",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/csv-excel-merger/SKILL.md"
+      ]
     },
     {
       "slug": "customer-journey-mapper",
@@ -1530,9 +1387,7 @@
         "references/journey-stages.md",
         "references/mermaid-diagrams.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/customer-journey-mapper",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/customer-journey-mapper/SKILL.md"
+      ]
     },
     {
       "slug": "customer-panel-of-experts",
@@ -1553,9 +1408,7 @@
       "userInvocable": false,
       "lines": 90,
       "words": 919,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/customer-panel-of-experts",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/customer-panel-of-experts/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "customer-review-aggregator",
@@ -1571,9 +1424,7 @@
         "references/intake-prompts.md",
         "references/output-templates.md",
         "references/sources.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/customer-review-aggregator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/customer-review-aggregator/SKILL.md"
+      ]
     },
     {
       "slug": "dark-mode-converter",
@@ -1592,9 +1443,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 613,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/dark-mode-converter",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/dark-mode-converter/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "data-pipeline-builder",
@@ -1619,9 +1468,7 @@
         "references/python-patterns.md",
         "references/quality-checks.md",
         "references/spec-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/data-pipeline-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/data-pipeline-builder/SKILL.md"
+      ]
     },
     {
       "slug": "database-migrator",
@@ -1649,9 +1496,7 @@
         "references/script-generation.md",
         "references/type-mapping.md",
         "references/validation.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/database-migrator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/database-migrator/SKILL.md"
+      ]
     },
     {
       "slug": "database-schema-designer",
@@ -1668,9 +1513,7 @@
         "references/output-format.md",
         "references/postgres.md",
         "references/schema-templates.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/database-schema-designer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/database-schema-designer/SKILL.md"
+      ]
     },
     {
       "slug": "deal-closer-playbook",
@@ -1691,9 +1534,7 @@
         "references/intelligence-gathering.md",
         "references/output-template.md",
         "references/playbook-strategy.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/deal-closer-playbook",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/deal-closer-playbook/SKILL.md"
+      ]
     },
     {
       "slug": "deal-momentum-analyzer",
@@ -1705,9 +1546,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 199,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/deal-momentum-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/deal-momentum-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "deal-review-framework",
@@ -1719,9 +1558,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 187,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/deal-review-framework",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/deal-review-framework/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "debate-simulator",
@@ -1733,9 +1570,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 212,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/debate-simulator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/debate-simulator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "dependency-auditor",
@@ -1747,9 +1582,7 @@
       "userInvocable": false,
       "lines": 186,
       "words": 472,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/dependency-auditor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/dependency-auditor/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "design-export-repair",
@@ -1778,9 +1611,7 @@
         "scripts/soffice.py",
         "scripts/unpack.py",
         "scripts/validate_pdf.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/design-export-repair",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/design-export-repair/SKILL.md"
+      ]
     },
     {
       "slug": "design-style-installer",
@@ -1800,9 +1631,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 561,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/design-style-installer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/design-style-installer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "design-system-generator",
@@ -1818,9 +1647,7 @@
         "references/components.md",
         "references/config-and-utilities.md",
         "references/design-tokens.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/design-system-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/design-system-generator/SKILL.md"
+      ]
     },
     {
       "slug": "design-tokens-sync",
@@ -1839,9 +1666,7 @@
       "userInvocable": false,
       "lines": 39,
       "words": 523,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/design-tokens-sync",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/design-tokens-sync/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "devils-advocate",
@@ -1856,9 +1681,7 @@
       "extraFiles": [
         "evals/evals.json",
         "references/techniques.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/devils-advocate",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/devils-advocate/SKILL.md"
+      ]
     },
     {
       "slug": "docker-debugger",
@@ -1870,9 +1693,7 @@
       "userInvocable": false,
       "lines": 170,
       "words": 435,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/docker-debugger",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/docker-debugger/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "email-subject-line-optimizer",
@@ -1884,9 +1705,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 190,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/email-subject-line-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/email-subject-line-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "email-template-generator",
@@ -1898,9 +1717,7 @@
       "userInvocable": false,
       "lines": 125,
       "words": 472,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/email-template-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/email-template-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "employee-handbook-builder",
@@ -1919,9 +1736,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 558,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/employee-handbook-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/employee-handbook-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "env-setup-wizard",
@@ -1933,9 +1748,7 @@
       "userInvocable": false,
       "lines": 183,
       "words": 430,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/env-setup-wizard",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/env-setup-wizard/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "error-boundary-creator",
@@ -1951,9 +1764,7 @@
         "references/async-and-reporting.md",
         "references/class-boundaries.md",
         "references/nextjs-error-handling.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/error-boundary-creator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/error-boundary-creator/SKILL.md"
+      ]
     },
     {
       "slug": "executive-dashboard-generator",
@@ -1969,9 +1780,7 @@
         "references/analysis-coverage.md",
         "references/best-practices.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/executive-dashboard-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/executive-dashboard-generator/SKILL.md"
+      ]
     },
     {
       "slug": "expansion-revenue-finder",
@@ -1996,9 +1805,7 @@
         "references/playbook-template.md",
         "references/rules-and-edge-cases.md",
         "references/scoring.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/expansion-revenue-finder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/expansion-revenue-finder/SKILL.md"
+      ]
     },
     {
       "slug": "expert-panel",
@@ -2010,9 +1817,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 203,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/expert-panel",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/expert-panel/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "fantasy-lineup-optimizer",
@@ -2024,9 +1829,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 188,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/fantasy-lineup-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/fantasy-lineup-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "financial-goal-planner",
@@ -2038,9 +1841,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 185,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/financial-goal-planner",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/financial-goal-planner/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "financial-parser",
@@ -2052,9 +1853,7 @@
       "userInvocable": false,
       "lines": 157,
       "words": 686,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/financial-parser",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/financial-parser/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "flashcard-generator",
@@ -2066,9 +1865,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 188,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/flashcard-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/flashcard-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "font-pairing-suggester",
@@ -2080,9 +1877,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 188,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/font-pairing-suggester",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/font-pairing-suggester/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "fresh-library-docs",
@@ -2101,9 +1896,7 @@
       "userInvocable": false,
       "lines": 69,
       "words": 534,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/fresh-library-docs",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/fresh-library-docs/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "full-codebase-migrator",
@@ -2127,9 +1920,7 @@
         "references/migration-types.md",
         "references/output-template.md",
         "references/workflow-detail.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/full-codebase-migrator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/full-codebase-migrator/SKILL.md"
+      ]
     },
     {
       "slug": "game-builder",
@@ -2141,9 +1932,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 190,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/game-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/game-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "game-recap-generator",
@@ -2155,9 +1944,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 187,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/game-recap-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/game-recap-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "game-strategy-simulator",
@@ -2169,9 +1956,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 189,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/game-strategy-simulator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/game-strategy-simulator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "gillby-water",
@@ -2183,9 +1968,7 @@
       "userInvocable": false,
       "lines": 73,
       "words": 1016,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/gillby-water",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/gillby-water/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "git-pr-reviewer",
@@ -2197,9 +1980,7 @@
       "userInvocable": false,
       "lines": 79,
       "words": 304,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/git-pr-reviewer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/git-pr-reviewer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "gmail-to-crm-pipeline",
@@ -2225,9 +2006,7 @@
         "references/pipeline-report.md",
         "references/response-templates.md",
         "references/scoring-model.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/gmail-to-crm-pipeline",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/gmail-to-crm-pipeline/SKILL.md"
+      ]
     },
     {
       "slug": "grill-the-brief",
@@ -2239,9 +2018,7 @@
       "userInvocable": false,
       "lines": 69,
       "words": 622,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/grill-the-brief",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/grill-the-brief/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "highlight-reel-scripter",
@@ -2253,9 +2030,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 188,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/highlight-reel-scripter",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/highlight-reel-scripter/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "hiring-scorecard",
@@ -2276,9 +2051,7 @@
         "references/competency-library.md",
         "references/output-template.md",
         "references/usage-and-customization.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/hiring-scorecard",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/hiring-scorecard/SKILL.md"
+      ]
     },
     {
       "slug": "hyperframes-ad-director",
@@ -2299,9 +2072,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 618,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/hyperframes-ad-director",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/hyperframes-ad-director/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "hyperframes-explainer-builder",
@@ -2322,9 +2093,7 @@
       "userInvocable": false,
       "lines": 52,
       "words": 630,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/hyperframes-explainer-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/hyperframes-explainer-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "hyperframes-local-promo",
@@ -2345,9 +2114,7 @@
       "userInvocable": false,
       "lines": 50,
       "words": 643,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/hyperframes-local-promo",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/hyperframes-local-promo/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "hyperframes-sales-demo-builder",
@@ -2368,9 +2135,7 @@
       "userInvocable": false,
       "lines": 59,
       "words": 627,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/hyperframes-sales-demo-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/hyperframes-sales-demo-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "hyperframes-testimonial-builder",
@@ -2391,9 +2156,7 @@
       "userInvocable": false,
       "lines": 50,
       "words": 604,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/hyperframes-testimonial-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/hyperframes-testimonial-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "hypothesis-testing-engine",
@@ -2405,9 +2168,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 264,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/hypothesis-testing-engine",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/hypothesis-testing-engine/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "icp-deep-scanner",
@@ -2428,9 +2189,7 @@
       "userInvocable": false,
       "lines": 113,
       "words": 1082,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/icp-deep-scanner",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/icp-deep-scanner/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "inbound-lead-qualifier",
@@ -2442,9 +2201,7 @@
       "userInvocable": false,
       "lines": 231,
       "words": 874,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/inbound-lead-qualifier",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/inbound-lead-qualifier/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "incident-responder",
@@ -2473,9 +2230,7 @@
         "references/incident-report-template.md",
         "references/investigation-protocol.md",
         "references/severity-matrix.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/incident-responder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/incident-responder/SKILL.md"
+      ]
     },
     {
       "slug": "injury-report-tracker",
@@ -2487,9 +2242,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 180,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/injury-report-tracker",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/injury-report-tracker/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "intent-signal-aggregator",
@@ -2501,9 +2254,7 @@
       "userInvocable": false,
       "lines": 105,
       "words": 497,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/intent-signal-aggregator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/intent-signal-aggregator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "internal-email-composer",
@@ -2515,9 +2266,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 175,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/internal-email-composer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/internal-email-composer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "inventory-reorder-planner",
@@ -2535,9 +2284,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 519,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/inventory-reorder-planner",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/inventory-reorder-planner/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "investor-update-writer",
@@ -2561,9 +2308,7 @@
         "references/output-template.md",
         "references/sensitive-situations.md",
         "references/tone-and-cadence.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/investor-update-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/investor-update-writer/SKILL.md"
+      ]
     },
     {
       "slug": "itinerary-optimizer",
@@ -2575,9 +2320,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 205,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/itinerary-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/itinerary-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "jev-audit",
@@ -2589,9 +2332,7 @@
       "userInvocable": false,
       "lines": 99,
       "words": 699,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/jev-audit",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/jev-audit/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "jev-eval",
@@ -2605,9 +2346,7 @@
       "words": 1030,
       "extraFiles": [
         "scripts/sweep.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/jev-eval",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/jev-eval/SKILL.md"
+      ]
     },
     {
       "slug": "jev-integrate",
@@ -2619,9 +2358,7 @@
       "userInvocable": false,
       "lines": 164,
       "words": 1199,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/jev-integrate",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/jev-integrate/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "job-application-optimizer",
@@ -2637,9 +2374,7 @@
         "references/cover-letter.md",
         "references/interview-prep.md",
         "references/resume-optimization.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/job-application-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/job-application-optimizer/SKILL.md"
+      ]
     },
     {
       "slug": "job-post-writer",
@@ -2656,9 +2391,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 607,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/job-post-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/job-post-writer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "job-profitability-analyzer",
@@ -2676,9 +2409,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 450,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/job-profitability-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/job-profitability-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "knowledge-base-builder",
@@ -2690,9 +2421,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 214,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/knowledge-base-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/knowledge-base-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "landing-page-copywriter",
@@ -2707,9 +2436,7 @@
       "extraFiles": [
         "references/frameworks.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/landing-page-copywriter",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/landing-page-copywriter/SKILL.md"
+      ]
     },
     {
       "slug": "landing-page-optimizer",
@@ -2727,9 +2454,7 @@
         "references/page-structure.md",
         "references/performance.md",
         "references/seo-and-tracking.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/landing-page-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/landing-page-optimizer/SKILL.md"
+      ]
     },
     {
       "slug": "lead-scoring-model",
@@ -2752,9 +2477,7 @@
       "extraFiles": [
         "references/inputs.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/lead-scoring-model",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/lead-scoring-model/SKILL.md"
+      ]
     },
     {
       "slug": "linkedin-post-optimizer",
@@ -2766,9 +2489,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 188,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/linkedin-post-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/linkedin-post-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "linkedin-sales-navigator-alt",
@@ -2785,9 +2506,7 @@
         "references/examples.md",
         "references/output-template.md",
         "references/tools-and-export.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/linkedin-sales-navigator-alt",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/linkedin-sales-navigator-alt/SKILL.md"
+      ]
     },
     {
       "slug": "local-seo-optimizer",
@@ -2807,9 +2526,7 @@
       "userInvocable": false,
       "lines": 35,
       "words": 535,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/local-seo-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/local-seo-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "lookalike-customer-finder",
@@ -2826,9 +2543,7 @@
         "references/examples.md",
         "references/output-template.md",
         "references/scoring-model.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/lookalike-customer-finder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/lookalike-customer-finder/SKILL.md"
+      ]
     },
     {
       "slug": "market-sizing",
@@ -2853,9 +2568,7 @@
         "references/methodology.md",
         "references/output-template.md",
         "references/research-sources.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/market-sizing",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/market-sizing/SKILL.md"
+      ]
     },
     {
       "slug": "mcp-server-builder",
@@ -2875,9 +2588,7 @@
       "userInvocable": false,
       "lines": 80,
       "words": 759,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/mcp-server-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/mcp-server-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "meeting-intelligence",
@@ -2889,9 +2600,7 @@
       "userInvocable": false,
       "lines": 150,
       "words": 652,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/meeting-intelligence",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/meeting-intelligence/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "meeting-to-tasks",
@@ -2913,9 +2622,7 @@
         "references/markers.md",
         "references/meeting-types.md",
         "references/output-templates.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/meeting-to-tasks",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/meeting-to-tasks/SKILL.md"
+      ]
     },
     {
       "slug": "motion-language-designer",
@@ -2934,9 +2641,7 @@
       "userInvocable": false,
       "lines": 36,
       "words": 566,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/motion-language-designer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/motion-language-designer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "multi-agent-client-onboarding",
@@ -2960,9 +2665,7 @@
         "references/agent-prompts.md",
         "references/final-deliverable-structure.md",
         "references/quality-standards.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/multi-agent-client-onboarding",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/multi-agent-client-onboarding/SKILL.md"
+      ]
     },
     {
       "slug": "mvp-case-builder",
@@ -2974,9 +2677,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 192,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/mvp-case-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/mvp-case-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "objection-pattern-detector",
@@ -2988,9 +2689,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 191,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/objection-pattern-detector",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/objection-pattern-detector/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "okr-generator",
@@ -3012,9 +2711,7 @@
         "references/inputs.md",
         "references/methodology.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/okr-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/okr-generator/SKILL.md"
+      ]
     },
     {
       "slug": "onboarding-checklist",
@@ -3037,9 +2734,7 @@
         "references/output-template.md",
         "references/scaling-and-pitfalls.md",
         "references/task-banks.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/onboarding-checklist",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/onboarding-checklist/SKILL.md"
+      ]
     },
     {
       "slug": "overnight-repo-auditor",
@@ -3067,9 +2762,7 @@
         "references/compilation-and-templates.md",
         "references/reconnaissance.md",
         "references/shared-rubric.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/overnight-repo-auditor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/overnight-repo-auditor/SKILL.md"
+      ]
     },
     {
       "slug": "performance-profiler",
@@ -3081,9 +2774,7 @@
       "userInvocable": false,
       "lines": 182,
       "words": 586,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/performance-profiler",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/performance-profiler/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "personalization-at-scale",
@@ -3102,9 +2793,7 @@
         "references/output-template.md",
         "references/patterns-by-type.md",
         "references/research-sources.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/personalization-at-scale",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/personalization-at-scale/SKILL.md"
+      ]
     },
     {
       "slug": "pipeline-health-analyzer",
@@ -3122,9 +2811,7 @@
         "references/forecasting.md",
         "references/output-template.md",
         "references/stage-analysis.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/pipeline-health-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/pipeline-health-analyzer/SKILL.md"
+      ]
     },
     {
       "slug": "pitch-deck-reviewer",
@@ -3149,9 +2836,7 @@
         "references/evaluation-framework.md",
         "references/objections-and-benchmarks.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/pitch-deck-reviewer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/pitch-deck-reviewer/SKILL.md"
+      ]
     },
     {
       "slug": "plan-in-files",
@@ -3163,9 +2848,7 @@
       "userInvocable": false,
       "lines": 69,
       "words": 585,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/plan-in-files",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/plan-in-files/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "play-by-play-generator",
@@ -3177,9 +2860,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 181,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/play-by-play-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/play-by-play-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "player-comparison-tool",
@@ -3191,9 +2872,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 193,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/player-comparison-tool",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/player-comparison-tool/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "podcast-content-suite",
@@ -3208,9 +2887,7 @@
       "extraFiles": [
         "references/component-specs.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/podcast-content-suite",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/podcast-content-suite/SKILL.md"
+      ]
     },
     {
       "slug": "podcast-studio",
@@ -3222,9 +2899,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 193,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/podcast-studio",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/podcast-studio/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "portfolio-analyzer",
@@ -3236,9 +2911,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 177,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/portfolio-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/portfolio-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "post-game-press-conference-simulator",
@@ -3250,9 +2923,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 204,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/post-game-press-conference-simulator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/post-game-press-conference-simulator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "practice-plan-creator",
@@ -3264,9 +2935,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 183,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/practice-plan-creator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/practice-plan-creator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "presentation-design-enhancer",
@@ -3278,9 +2947,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 185,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/presentation-design-enhancer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/presentation-design-enhancer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "pricing-change-strategist",
@@ -3301,9 +2968,7 @@
       "userInvocable": false,
       "lines": 83,
       "words": 742,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/pricing-change-strategist",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/pricing-change-strategist/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "pricing-strategy",
@@ -3326,9 +2991,7 @@
         "references/best-practices.md",
         "references/output-template.md",
         "references/required-inputs.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/pricing-strategy",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/pricing-strategy/SKILL.md"
+      ]
     },
     {
       "slug": "product-launch-war-room",
@@ -3349,9 +3012,7 @@
       "userInvocable": false,
       "lines": 82,
       "words": 712,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/product-launch-war-room",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/product-launch-war-room/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "prospect-panel-simulator",
@@ -3372,9 +3033,7 @@
       "userInvocable": false,
       "lines": 78,
       "words": 753,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/prospect-panel-simulator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/prospect-panel-simulator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "prospect-research-compiler",
@@ -3386,9 +3045,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 187,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/prospect-research-compiler",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/prospect-research-compiler/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "quiz-maker",
@@ -3400,9 +3057,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 181,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/quiz-maker",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/quiz-maker/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "quota-setting-calculator",
@@ -3414,9 +3069,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 181,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/quota-setting-calculator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/quota-setting-calculator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "raise-negotiation-prep",
@@ -3428,9 +3081,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 177,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/raise-negotiation-prep",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/raise-negotiation-prep/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "ramping-rep-tracker",
@@ -3442,9 +3093,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 180,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/ramping-rep-tracker",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/ramping-rep-tracker/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "react-component-generator",
@@ -3456,9 +3105,7 @@
       "userInvocable": false,
       "lines": 155,
       "words": 417,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/react-component-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/react-component-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "reddit-analyzer",
@@ -3470,9 +3117,7 @@
       "userInvocable": false,
       "lines": 143,
       "words": 624,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/reddit-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/reddit-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "regex-debugger",
@@ -3484,9 +3129,7 @@
       "userInvocable": false,
       "lines": 194,
       "words": 754,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/regex-debugger",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/regex-debugger/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "renewal-predictor",
@@ -3511,9 +3154,7 @@
         "references/output-template.md",
         "references/save-plays.md",
         "references/signals.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/renewal-predictor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/renewal-predictor/SKILL.md"
+      ]
     },
     {
       "slug": "rep-performance-scorecard",
@@ -3525,9 +3166,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 181,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/rep-performance-scorecard",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/rep-performance-scorecard/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "responsive-layout-builder",
@@ -3539,9 +3178,7 @@
       "userInvocable": false,
       "lines": 241,
       "words": 651,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/responsive-layout-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/responsive-layout-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "review-response-writer",
@@ -3558,9 +3195,7 @@
       "userInvocable": false,
       "lines": 39,
       "words": 573,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/review-response-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/review-response-writer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "roi-calculator",
@@ -3584,9 +3219,7 @@
         "references/methodology.md",
         "references/output-template.md",
         "references/rules-and-protocol.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/roi-calculator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/roi-calculator/SKILL.md"
+      ]
     },
     {
       "slug": "runbook-generator",
@@ -3609,9 +3242,7 @@
         "references/discovery-patterns.md",
         "references/output-template.md",
         "references/writing-style.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/runbook-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/runbook-generator/SKILL.md"
+      ]
     },
     {
       "slug": "saas-replacement-planner",
@@ -3637,9 +3268,7 @@
         "references/analysis-guidelines.md",
         "references/output-template.md",
         "references/patterns.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/saas-replacement-planner",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/saas-replacement-planner/SKILL.md"
+      ]
     },
     {
       "slug": "sales-call-prep-assistant",
@@ -3651,9 +3280,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 187,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-call-prep-assistant",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-call-prep-assistant/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sales-coaching-plan-generator",
@@ -3665,9 +3292,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 181,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-coaching-plan-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-coaching-plan-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sales-comp-plan-designer",
@@ -3679,9 +3304,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 180,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-comp-plan-designer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-comp-plan-designer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sales-forecast-builder",
@@ -3693,9 +3316,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 184,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-forecast-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-forecast-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sales-methodology-implementer",
@@ -3713,9 +3334,7 @@
         "references/output-template.md",
         "references/templates-and-crm.md",
         "references/training-and-coaching.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-methodology-implementer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-methodology-implementer/SKILL.md"
+      ]
     },
     {
       "slug": "scout",
@@ -3733,9 +3352,7 @@
       "userInvocable": false,
       "lines": 104,
       "words": 539,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/scout",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/scout/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "scout-pro",
@@ -3758,9 +3375,7 @@
         "references/patterns-and-logging.md",
         "references/response-format.md",
         "references/skill-inventory.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/scout-pro",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/scout-pro/SKILL.md"
+      ]
     },
     {
       "slug": "scouting-report-builder",
@@ -3772,9 +3387,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 178,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/scouting-report-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/scouting-report-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "screenshot-to-code",
@@ -3789,9 +3402,7 @@
       "extraFiles": [
         "references/stack-setup.md",
         "references/visual-check.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/screenshot-to-code",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/screenshot-to-code/SKILL.md"
+      ]
     },
     {
       "slug": "sec-filing-puller",
@@ -3811,9 +3422,7 @@
         "tests/fixtures/aapl_companyfacts_subset.json",
         "tests/fixtures/synthetic_restatement.json",
         "tests/test_sec_pull.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sec-filing-puller",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sec-filing-puller/SKILL.md"
+      ]
     },
     {
       "slug": "security-pentest-planner",
@@ -3833,9 +3442,7 @@
       "extraFiles": [
         "references/plan-template.md",
         "references/recon-commands.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/security-pentest-planner",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/security-pentest-planner/SKILL.md"
+      ]
     },
     {
       "slug": "seo-keyword-cluster-builder",
@@ -3847,9 +3454,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 191,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/seo-keyword-cluster-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/seo-keyword-cluster-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "seo-optimizer",
@@ -3861,9 +3466,7 @@
       "userInvocable": false,
       "lines": 233,
       "words": 965,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/seo-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/seo-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "session-handoff",
@@ -3875,9 +3478,7 @@
       "userInvocable": false,
       "lines": 91,
       "words": 697,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/session-handoff",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/session-handoff/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "skill-composer-studio",
@@ -3889,9 +3490,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 262,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/skill-composer-studio",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/skill-composer-studio/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "skill-navigator",
@@ -3903,9 +3502,7 @@
       "userInvocable": false,
       "lines": 62,
       "words": 354,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/skill-navigator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/skill-navigator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "slack-message-formatter",
@@ -3917,9 +3514,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 183,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/slack-message-formatter",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/slack-message-formatter/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sms-text-optimizer",
@@ -3931,9 +3526,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 181,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sms-text-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sms-text-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "social-repurposer",
@@ -3945,9 +3538,7 @@
       "userInvocable": false,
       "lines": 203,
       "words": 789,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/social-repurposer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/social-repurposer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "social-selling-content-generator",
@@ -3965,9 +3556,7 @@
         "references/examples.md",
         "references/output-template.md",
         "references/persona-templates.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/social-selling-content-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/social-selling-content-generator/SKILL.md"
+      ]
     },
     {
       "slug": "sow-generator",
@@ -3991,9 +3580,7 @@
         "references/pricing-templates.md",
         "references/required-inputs.md",
         "references/risk-management.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sow-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sow-generator/SKILL.md"
+      ]
     },
     {
       "slug": "sports-betting-analyzer",
@@ -4005,9 +3592,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 186,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sports-betting-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sports-betting-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sports-meme-creator",
@@ -4019,9 +3604,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 196,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sports-meme-creator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sports-meme-creator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sports-podcast-outline-generator",
@@ -4033,9 +3616,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 201,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sports-podcast-outline-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sports-podcast-outline-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sports-trivia-builder",
@@ -4047,9 +3628,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 205,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sports-trivia-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sports-trivia-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "spreadsheet-model-auditor",
@@ -4068,9 +3647,7 @@
         "scripts/audit_xlsx.py",
         "tests/build_fixtures.py",
         "tests/run_tests.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/spreadsheet-model-auditor",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/spreadsheet-model-auditor/SKILL.md"
+      ]
     },
     {
       "slug": "spreadsheet-qa",
@@ -4100,9 +3677,7 @@
         "tests/questions/q3_segment_revenue.json",
         "tests/questions/q4_top_customers.json",
         "tests/run_tests.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/spreadsheet-qa",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/spreadsheet-qa/SKILL.md"
+      ]
     },
     {
       "slug": "statement-extract-and-prove",
@@ -4121,9 +3696,7 @@
         "scripts/prove.py",
         "tests/make_fixtures.py",
         "tests/run_tests.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/statement-extract-and-prove",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/statement-extract-and-prove/SKILL.md"
+      ]
     },
     {
       "slug": "static-analysis-sweep",
@@ -4142,9 +3715,7 @@
       "userInvocable": false,
       "lines": 84,
       "words": 541,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/static-analysis-sweep",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/static-analysis-sweep/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "stock-photo-finder",
@@ -4156,9 +3727,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 186,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/stock-photo-finder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/stock-photo-finder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "sub-agent-orchestrator",
@@ -4182,9 +3751,7 @@
         "references/templates.md",
         "references/visual-and-reporting.md",
         "references/workflow-schema.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/sub-agent-orchestrator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sub-agent-orchestrator/SKILL.md"
+      ]
     },
     {
       "slug": "tax-strategy-optimizer",
@@ -4196,9 +3763,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 187,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/tax-strategy-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/tax-strategy-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "team-chemistry-evaluator",
@@ -4210,9 +3775,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 198,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/team-chemistry-evaluator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/team-chemistry-evaluator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "tech-due-diligence",
@@ -4232,9 +3795,7 @@
       "extraFiles": [
         "references/investigation-protocol.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/tech-due-diligence",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/tech-due-diligence/SKILL.md"
+      ]
     },
     {
       "slug": "technical-writer",
@@ -4249,9 +3810,7 @@
       "extraFiles": [
         "references/style-guide.md",
         "references/templates.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/technical-writer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/technical-writer/SKILL.md"
+      ]
     },
     {
       "slug": "template-deck-builder",
@@ -4276,9 +3835,7 @@
         "tests/sloppy_edit.py",
         "tests/storyboard_bad.json",
         "tests/storyboard_good.json"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/template-deck-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/template-deck-builder/SKILL.md"
+      ]
     },
     {
       "slug": "territory-planning-optimizer",
@@ -4290,9 +3847,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 178,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/territory-planning-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/territory-planning-optimizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "test-coverage-improver",
@@ -4304,9 +3859,7 @@
       "userInvocable": false,
       "lines": 208,
       "words": 598,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/test-coverage-improver",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/test-coverage-improver/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "trade-quote-builder",
@@ -4325,9 +3878,7 @@
         "references/terms-and-exclusions.md",
         "references/unit-cost-starter.md",
         "scripts/build_quote.py"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/trade-quote-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/trade-quote-builder/SKILL.md"
+      ]
     },
     {
       "slug": "training-log-analyzer",
@@ -4339,9 +3890,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 199,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/training-log-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/training-log-analyzer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "trash-talk-generator",
@@ -4353,9 +3902,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 180,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/trash-talk-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/trash-talk-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "typography-scale-builder",
@@ -4374,9 +3921,7 @@
       "userInvocable": false,
       "lines": 36,
       "words": 610,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/typography-scale-builder",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/typography-scale-builder/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "utm-link-generator",
@@ -4397,9 +3942,7 @@
         "references/naming-conventions.md",
         "references/platform-variants.md",
         "references/registry-schema.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/utm-link-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/utm-link-generator/SKILL.md"
+      ]
     },
     {
       "slug": "utm-parameter-generator",
@@ -4411,9 +3954,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 190,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/utm-parameter-generator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/utm-parameter-generator/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "weak-signal-synthesizer",
@@ -4425,9 +3966,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 264,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/weak-signal-synthesizer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/weak-signal-synthesizer/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "webinar-content-repurposer",
@@ -4443,9 +3982,7 @@
         "references/asset-catalog.md",
         "references/best-practices.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/webinar-content-repurposer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/webinar-content-repurposer/SKILL.md"
+      ]
     },
     {
       "slug": "webinar-to-content-multiplier",
@@ -4457,9 +3994,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 189,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/webinar-to-content-multiplier",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/webinar-to-content-multiplier/SKILL.md"
+      "extraFiles": []
     },
     {
       "slug": "weekly-business-report",
@@ -4482,9 +4017,7 @@
         "references/configuration.md",
         "references/data-and-calculations.md",
         "references/output-template.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/weekly-business-report",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/weekly-business-report/SKILL.md"
+      ]
     },
     {
       "slug": "workflow-automator",
@@ -4511,9 +4044,7 @@
         "references/intake.md",
         "references/output-template.md",
         "references/tool-recommendations.md"
-      ],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/workflow-automator",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/workflow-automator/SKILL.md"
+      ]
     },
     {
       "slug": "workout-program-designer",
@@ -4525,9 +4056,7 @@
       "userInvocable": false,
       "lines": 60,
       "words": 212,
-      "extraFiles": [],
-      "githubUrl": "https://github.com/OneWave-AI/claude-skills/tree/main/workout-program-designer",
-      "rawUrl": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/workout-program-designer/SKILL.md"
+      "extraFiles": []
     }
   ]
 }

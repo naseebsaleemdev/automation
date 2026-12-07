@@ -149,7 +149,7 @@ export const SkillWorkspace: React.FC<SkillWorkspaceProps> = ({
     setIsStreaming(false);
   };
 
-  const handleRunPrompt = async (promptText?: string) => {
+  const handleRunPrompt = async (promptText?: string, baseHistory?: ChatMessage[]) => {
     const trimmed = (promptText ?? input).trim();
     if (!trimmed || isStreaming) return;
 
@@ -160,7 +160,7 @@ export const SkillWorkspace: React.FC<SkillWorkspaceProps> = ({
       text: trimmed,
     };
     const modelMsgId = `m-${Date.now()}`;
-    const nextHistory = [...messages, userMsg];
+    const nextHistory = [...(baseHistory ?? messages), userMsg];
 
     setMessages([...nextHistory, { id: modelMsgId, role: 'model', text: '' }]);
     if (!promptText) setInput('');
@@ -455,8 +455,25 @@ export const SkillWorkspace: React.FC<SkillWorkspaceProps> = ({
           )}
 
           {error && (
-            <div className="mx-auto mt-4 max-w-3xl rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
-              {error}
+            <div className="mx-auto mt-4 flex max-w-3xl items-center justify-between gap-3 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
+              <span>{error}</span>
+              {messages.some((m) => m.role === 'user') && !isStreaming && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    const lastUserIdx = [...messages].reverse().findIndex((m) => m.role === 'user');
+                    if (lastUserIdx !== -1) {
+                      const actualIdx = messages.length - 1 - lastUserIdx;
+                      const lastUser = messages[actualIdx];
+                      const priorHistory = messages.slice(0, actualIdx);
+                      handleRunPrompt(lastUser.text, priorHistory);
+                    }
+                  }}
+                  className="shrink-0 rounded-lg border border-red-300 bg-white px-3 py-1 text-xs font-semibold text-red-800 transition-colors hover:bg-red-100"
+                >
+                  Retry
+                </button>
+              )}
             </div>
           )}
         </div>

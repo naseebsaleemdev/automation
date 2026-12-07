@@ -1,5 +1,3 @@
-export type CliTarget = 'claude' | 'codex' | 'gemini' | 'cursor';
-
 export interface SkillEntry {
   slug: string;
   name: string;
@@ -11,8 +9,6 @@ export interface SkillEntry {
   lines: number;
   words: number;
   extraFiles: string[];
-  githubUrl: string;
-  rawUrl: string;
 }
 
 export interface CategorySummary {
@@ -26,18 +22,11 @@ export interface PluginEntry {
   version: string;
   description: string;
   keywords: string[];
-  homepage: string;
-  documentationUrl: string;
 }
 
 export interface SkillsCatalog {
   repo: {
-    owner: string;
-    name: string;
-    url: string;
-    license: string;
     standard: string;
-    standardUrl: string;
     totalSkills: number;
     totalCategories: number;
     totalWithExtras: number;

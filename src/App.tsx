@@ -1,10 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
-  ArrowUpRight,
   Check,
   FileCode2,
-  FolderGit2,
   Layers,
   Play,
   Plus,
@@ -12,35 +10,12 @@ import {
   X,
 } from 'lucide-react';
 import catalogRaw from './data/skills-catalog.json';
-import { CliTarget, SkillEntry, SkillsCatalog } from './types/skills';
+import { SkillEntry, SkillsCatalog } from './types/skills';
 import { SkillInspector } from './components/SkillInspector';
 import { SkillWorkspace } from './components/SkillWorkspace';
 import { StackDrawer } from './components/StackDrawer';
 
 const catalog = catalogRaw as SkillsCatalog;
-
-const CLI_QUICK_COMMANDS: Record<CliTarget, { label: string; command: string; pathHint: string }> = {
-  claude: {
-    label: 'Claude Code',
-    command: 'git clone https://github.com/OneWave-AI/claude-skills.git ~/.claude/skills',
-    pathHint: '~/.claude/skills',
-  },
-  codex: {
-    label: 'OpenAI Codex CLI',
-    command: 'git clone https://github.com/OneWave-AI/claude-skills.git ~/.codex/skills',
-    pathHint: '~/.codex/skills',
-  },
-  gemini: {
-    label: 'Gemini CLI',
-    command: 'git clone https://github.com/OneWave-AI/claude-skills.git ~/.gemini/skills',
-    pathHint: '~/.gemini/skills',
-  },
-  cursor: {
-    label: 'Cursor',
-    command: 'git clone https://github.com/OneWave-AI/claude-skills.git .cursor/skills',
-    pathHint: '.cursor/skills',
-  },
-};
 
 const SKILL_SPEC_SAMPLE = `---
 name: skill-name                 # required — kebab-case, matches the folder
@@ -51,7 +26,12 @@ model: inherit                   # optional — pin a session model
 
 # Skill prompt instructions...`;
 
-const QUICK_LAUNCH_SLUGS = ['code-review-pro', 'landing-page-copywriter', 'security-pentest-planner', 'cash-flow-forecaster'];
+const QUICK_LAUNCH_SLUGS = [
+  'code-review-pro',
+  'landing-page-copywriter',
+  'security-pentest-planner',
+  'cash-flow-forecaster',
+];
 
 type SortMode = 'alpha' | 'lines' | 'scripted';
 
@@ -64,7 +44,6 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('ALL');
   const [sortMode, setSortMode] = useState<SortMode>('alpha');
-  const [cliTarget, setCliTarget] = useState<CliTarget>('claude');
   const [inspectedSkill, setInspectedSkill] = useState<SkillEntry | null>(null);
   const [activeWorkspaceSkill, setActiveWorkspaceSkill] = useState<SkillEntry | null>(null);
   const [stackOpen, setStackOpen] = useState(false);
@@ -77,7 +56,7 @@ export default function App() {
 
   const [stackSlugs, setStackSlugs] = useState<string[]>(() => {
     try {
-      const saved = localStorage.getItem('onewave_skill_stack');
+      const saved = localStorage.getItem('agent_skills_stack');
       return saved ? JSON.parse(saved) : ['agent-army', 'scout', 'code-review-pro'];
     } catch {
       return ['agent-army', 'scout', 'code-review-pro'];
@@ -88,7 +67,7 @@ export default function App() {
 
   useEffect(() => {
     try {
-      localStorage.setItem('onewave_skill_stack', JSON.stringify(stackSlugs));
+      localStorage.setItem('agent_skills_stack', JSON.stringify(stackSlugs));
     } catch {
       // Ignore storage quota errors
     }
@@ -162,6 +141,7 @@ export default function App() {
   const handleOpenRunner = (skill?: SkillEntry) => {
     const fallback = skillsBySlug.get('code-review-pro') || catalog.skills[0];
     setInspectedSkill(null);
+    setStackOpen(false);
     setActiveWorkspaceSkill(skill || fallback);
   };
 
@@ -203,7 +183,7 @@ export default function App() {
             href="#top"
             className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
           >
-            OneWave Skills
+            Agent Skills Studio
           </a>
 
           <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
@@ -220,10 +200,10 @@ export default function App() {
               Plugins
             </a>
             <a
-              href="#cli-setup"
+              href="#workflow-guide"
               className="whitespace-nowrap shrink-0 transition-colors hover:text-slate-900"
             >
-              CLI Setup
+              Workflow Guide
             </a>
             <a
               href="#skill-format"
@@ -254,18 +234,18 @@ export default function App() {
             <div className="flex flex-col justify-between lg:col-span-7">
               <div>
                 <div className="text-xs font-medium text-slate-500">
-                  OneWave-AI/claude-skills · All-in-One Portal · MIT License
+                  {catalog.repo.totalSkills} Modular Skills · All-in-One Workspace · {catalog.repo.totalCategories} Domains
                 </div>
                 <h1
                   className="font-display mt-3 max-w-2xl text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[42px] lg:leading-[1.12]"
                   style={{ textWrap: 'balance' }}
                 >
-                  Run any of 230 agent skills directly inside this portal.
+                  Run any of {catalog.repo.totalSkills} agent skills directly inside this portal.
                 </h1>
                 <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600">
                   Everything under one roof—no terminal hopping required. Pick any skill from the
-                  OneWave AI repository, attach files or paste context, and execute the full skill
-                  prompt live right here, or export CLI bundles whenever you want.
+                  library, attach files or paste context, and execute the full workflow live right
+                  here, or export saved Markdown bundles anytime.
                 </p>
               </div>
 
@@ -283,16 +263,6 @@ export default function App() {
                   className="inline-flex items-center gap-2 whitespace-nowrap shrink-0 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50"
                 >
                   <span>Browse All {catalog.repo.totalSkills} Skills</span>
-                </a>
-                <a
-                  href={catalog.repo.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 px-2 py-2.5 text-sm font-medium text-slate-600 transition-colors hover:text-slate-900"
-                >
-                  <FolderGit2 className="h-4 w-4" />
-                  <span>GitHub</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </div>
             </div>
@@ -390,7 +360,7 @@ export default function App() {
             </div>
           </div>
 
-          {/* Full-width 4-column Repository Metrics Strip */}
+          {/* Full-width 4-column Metrics Strip */}
           <div className="mt-10 grid grid-cols-2 divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white sm:grid-cols-4 sm:divide-x sm:divide-y-0">
             <div className="px-6 py-5">
               <div className="text-xs font-medium text-slate-500">Runnable Skills</div>
@@ -405,13 +375,13 @@ export default function App() {
               </div>
             </div>
             <div className="px-6 py-5">
-              <div className="text-xs font-medium text-slate-500">With Scripts &amp; Refs</div>
+              <div className="text-xs font-medium text-slate-500">With Supporting Files</div>
               <div className="font-display mt-1 text-2xl font-bold tracking-tight text-slate-900 tabular-nums">
                 {catalog.repo.totalWithExtras}
               </div>
             </div>
             <div className="px-6 py-5">
-              <div className="text-xs font-medium text-slate-500">Official Plugins</div>
+              <div className="text-xs font-medium text-slate-500">Multi-Agent Plugins</div>
               <div className="font-display mt-1 text-2xl font-bold tracking-tight text-slate-900 tabular-nums">
                 {catalog.plugins.length}
               </div>
@@ -457,7 +427,7 @@ export default function App() {
                         : 'text-slate-700 hover:bg-slate-100'
                     }`}
                   >
-                    <span className="truncate">With Scripts &amp; Refs</span>
+                    <span className="truncate">With Supporting Files</span>
                     <span
                       className={`tabular-nums text-xs ${
                         selectedCategory === 'SCRIPTED' ? 'text-slate-300' : 'text-slate-400'
@@ -532,7 +502,7 @@ export default function App() {
                       [
                         { id: 'alpha', label: 'A–Z' },
                         { id: 'lines', label: 'Longest' },
-                        { id: 'scripted', label: 'Scripted' },
+                        { id: 'scripted', label: 'With Files' },
                       ] as { id: SortMode; label: string }[]
                     ).map((mode) => (
                       <button
@@ -569,7 +539,7 @@ export default function App() {
                       {' '}
                       in{' '}
                       <strong className="font-medium text-slate-700">
-                        {selectedCategory === 'SCRIPTED' ? 'With Scripts & Refs' : selectedCategory}
+                        {selectedCategory === 'SCRIPTED' ? 'With Supporting Files' : selectedCategory}
                       </strong>
                     </span>
                   )}
@@ -654,7 +624,7 @@ export default function App() {
                                 <>
                                   <span aria-hidden="true">·</span>
                                   <span className="tabular-nums text-slate-700">
-                                    {skill.extraFiles.length} bundled files
+                                    {skill.extraFiles.length} supporting files
                                   </span>
                                 </>
                               )}
@@ -709,18 +679,18 @@ export default function App() {
           </div>
         </section>
 
-        {/* Official Plugins Section */}
+        {/* Featured Plugins Section */}
         <section id="plugins" className="border-t border-slate-200 py-14">
           <div className="max-w-2xl">
             <div className="text-xs font-medium text-slate-500">
-              Claude Code Marketplace · .claude-plugin/marketplace.json
+              Multi-Agent Bundles
             </div>
             <h2 className="font-display mt-2 text-2xl font-bold tracking-tight text-slate-900">
               Featured Multi-Agent Plugins
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              Packaged plugin bundles shipped directly inside the repository for orchestrating
-              parallel agent armies and mapping multi-skill workflows.
+              Specialized orchestration plugins included in this workspace for parallel workflows
+              and guided skill routing.
             </p>
           </div>
 
@@ -734,7 +704,7 @@ export default function App() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 text-xs text-slate-500">
-                      <span className="font-mono">plugins/{plugin.name}</span>
+                      <span className="font-mono">/{plugin.name}</span>
                       <span className="tabular-nums">v{plugin.version}</span>
                     </div>
                     <h3 className="font-display mt-2 text-lg font-bold text-slate-900">
@@ -750,26 +720,26 @@ export default function App() {
 
                   <div className="mt-6 flex items-center justify-between gap-3 border-t border-slate-100 pt-4">
                     {matchingSkill ? (
-                      <button
-                        type="button"
-                        onClick={() => handleOpenRunner(matchingSkill)}
-                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900"
-                      >
-                        <Play className="h-3 w-3" />
-                        <span>Run /{plugin.name}</span>
-                      </button>
+                      <>
+                        <button
+                          type="button"
+                          onClick={() => handleOpenRunner(matchingSkill)}
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900"
+                        >
+                          <Play className="h-3 w-3" />
+                          <span>Run /{plugin.name}</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setInspectedSkill(matchingSkill)}
+                          className="text-xs font-medium text-slate-600 hover:text-slate-900"
+                        >
+                          Inspect Spec
+                        </button>
+                      </>
                     ) : (
                       <span className="text-xs text-slate-400">Plugin Bundle</span>
                     )}
-                    <a
-                      href={plugin.homepage}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 hover:text-slate-900"
-                    >
-                      <span>Plugin Repo</span>
-                      <ArrowUpRight className="h-3.5 w-3.5" />
-                    </a>
                   </div>
                 </div>
               );
@@ -777,34 +747,37 @@ export default function App() {
           </div>
         </section>
 
-        {/* CLI Setup & Skill Specification */}
-        <section id="cli-setup" className="border-t border-slate-200 py-14">
+        {/* Workspace Guide & Skill Specification */}
+        <section id="workflow-guide" className="border-t border-slate-200 py-14">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <h2 className="font-display text-2xl font-bold tracking-tight text-slate-900">
-                Optional Local CLI Setup
+                All-in-One Workspace Workflow
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Prefer running locally in your terminal? Clone the repository once into your agent
-                directory to use all {catalog.repo.totalSkills} skills offline in Claude Code, Codex
-                CLI, Gemini CLI, or Cursor.
+                Every capability runs inside this browser workspace with zero external setup
+                required.
               </p>
 
               <div className="mt-6 divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white">
-                {(Object.keys(CLI_QUICK_COMMANDS) as CliTarget[]).map((target) => {
-                  const info = CLI_QUICK_COMMANDS[target];
-                  return (
-                    <div key={target} className="p-4">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-sm font-semibold text-slate-900">{info.label}</span>
-                        <span className="font-mono text-xs text-slate-500">{info.pathHint}</span>
-                      </div>
-                      <pre className="mt-2 overflow-x-auto rounded-lg bg-slate-950 px-3 py-2.5 font-mono text-xs text-slate-200">
-                        <code>{info.command}</code>
-                      </pre>
-                    </div>
-                  );
-                })}
+                <div className="p-4">
+                  <div className="text-sm font-semibold text-slate-900">01. Match or Pick a Skill</div>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                    Describe your task in Scout Task Matcher or filter all {catalog.repo.totalSkills} skills by domain category and keyword.
+                  </p>
+                </div>
+                <div className="p-4">
+                  <div className="text-sm font-semibold text-slate-900">02. Attach Context &amp; Stream Output</div>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                    Paste code, briefs, or upload local files (.md, .ts, .json, .csv, .txt) and iterate across multi-turn follow-ups in the Live Skill Runner.
+                  </p>
+                </div>
+                <div className="p-4">
+                  <div className="text-sm font-semibold text-slate-900">03. Export or Pin to Custom Stack</div>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                    Save generated Markdown outputs directly, or pin your favorite skills into Custom Stack to download a combined pack anytime.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -813,27 +786,19 @@ export default function App() {
                 SKILL.md Specification
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Skills stay self-contained and zero-dependency. Only{' '}
+                Skills stay self-contained and modular. Only{' '}
                 <code className="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-xs">name</code>{' '}
                 and{' '}
                 <code className="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-xs">
                   description
                 </code>{' '}
-                in YAML frontmatter are required; the body acts as the system prompt.
+                in YAML frontmatter are required; the Markdown body drives the skill execution.
               </p>
 
               <div className="mt-6 overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-slate-100">
                 <div className="flex items-center justify-between border-b border-slate-800 bg-slate-900 px-4 py-2.5">
                   <span className="font-mono text-xs text-slate-400">skill-name/SKILL.md</span>
-                  <a
-                    href={catalog.repo.standardUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-xs text-slate-300 hover:text-white"
-                  >
-                    <span>agentskills.io</span>
-                    <ArrowUpRight className="h-3 w-3" />
-                  </a>
+                  <span className="text-xs text-slate-400">{catalog.repo.standard}</span>
                 </div>
                 <pre className="overflow-x-auto p-5 font-mono text-xs leading-relaxed text-slate-200">
                   <code>{SKILL_SPEC_SAMPLE}</code>
@@ -848,32 +813,17 @@ export default function App() {
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-[1360px] flex-col items-start justify-between gap-4 px-6 py-8 text-xs text-slate-500 sm:flex-row sm:items-center">
           <div>
-            OneWave AI Claude Skills · MIT License · {catalog.repo.totalSkills} Skills Indexed
+            Agent Skills Studio · {catalog.repo.totalSkills} Skills Indexed
           </div>
           <div className="flex items-center gap-6">
-            <a
-              href={catalog.repo.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-slate-900"
-            >
-              GitHub Repository
+            <a href="#catalog" className="hover:text-slate-900">
+              Catalog
             </a>
-            <a
-              href={catalog.repo.standardUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-slate-900"
-            >
-              Agent Skills Standard
+            <a href="#plugins" className="hover:text-slate-900">
+              Plugins
             </a>
-            <a
-              href="https://www.onewave-ai.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-slate-900"
-            >
-              OneWave AI
+            <a href="#skill-format" className="hover:text-slate-900">
+              Skill Format
             </a>
           </div>
         </div>
@@ -894,28 +844,25 @@ export default function App() {
       {/* Skill Inspector Drawer */}
       <SkillInspector
         skill={inspectedSkill}
-        cliTarget={cliTarget}
-        onCliTargetChange={setCliTarget}
         isInStack={inspectedSkill ? stackSet.has(inspectedSkill.slug) : false}
         onToggleStack={toggleStackSkill}
         onRunSkill={handleOpenRunner}
         onClose={() => setInspectedSkill(null)}
       />
 
-      {/* Custom Stack Installer Drawer */}
+      {/* Custom Stack Drawer */}
       <StackDrawer
         open={stackOpen}
         onClose={() => setStackOpen(false)}
         selectedSlugs={stackSlugs}
         skillsBySlug={skillsBySlug}
-        cliTarget={cliTarget}
-        onCliTargetChange={setCliTarget}
         onRemoveSlug={(slug) => setStackSlugs((prev) => prev.filter((item) => item !== slug))}
         onClearAll={() => setStackSlugs([])}
         onInspectSkill={(skill) => {
           setStackOpen(false);
           setInspectedSkill(skill);
         }}
+        onRunSkill={(skill) => handleOpenRunner(skill)}
       />
     </div>
   );
