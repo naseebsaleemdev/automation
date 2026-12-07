@@ -1,0 +1,6 @@
+{
+  "name": "OneWave AI Claude Skills",
+  "description": "Interactive registry, reader, and installer for OneWave AI's 230 open-source Claude Code, Codex CLI, and Gemini CLI skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
